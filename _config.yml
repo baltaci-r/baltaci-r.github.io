@@ -2,13 +2,13 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Razan Baltaji  # the website title (if blank, full name will be used instead)
+title: Razan Baltaji # the website title (if blank, full name will be used instead)
 first_name: Razan
-middle_name: 
+middle_name:
 last_name: Baltaji
 contact_note: >
- You can reach out to me at baltaji [at] illinois [dot] edu
-description: > 
+  You can reach out to me at baltaji [at] illinois [dot] edu
+description: >
   Razan Baltaji researches multi-agent AI safety, LLM cooperation,
   and collective intelligence. Open to collaborations, media interviews,
   and research scientist opportunities.
@@ -19,7 +19,7 @@ lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🚴‍♀️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://baltaci-r.github.io # the base hostname & protocol for your site
-baseurl: 
+baseurl:
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
@@ -87,7 +87,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: false # blog_name will be displayed in your blog page
-blog_description:  # a simple whitespace theme for academics
+blog_description: # a simple whitespace theme for academics
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 

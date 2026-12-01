@@ -1,140 +1,134 @@
 {
   "basics": {
-  "name": "Razan Baltaji",
-  "label": "Ph.D. Student, Electrical and Computer Engineering",
-  "email": "baltaji@illinois.edu",
-  "url": "",
-  "summary": "",
-  "location": {
-    "address": "",
-    "postalCode": "",
-    "city": "Champaign",
-    "countryCode": "US",
-    "region": "IL"
-  },
-  "profiles": [
-    {
-      "network": "LinkedIn",
-      "username": "razanbaltaji",
-      "url": "https://linkedin.com/in/razanbaltaji"
-    }
-  ]
-},
-"work": [
-  {
-    "name": "Coordinated Science Laboratory, University of Illinois Urbana-Champaign",
-    "location": "Champaign, IL",
-    "position": "Graduate Research Assistant",
-    "startDate": "2021-08-01",
-    "endDate": ""
-  },
-  {
-    "name": "IBM Research",
-    "location": "Yorktown Heights, NY",
-    "position": "Research Intern",
-    "startDate": "2022-05-01",
-    "endDate": "2022-08-31"
-  },
-  {
-    "name": "IBM Research",
-    "location": "Yorktown Heights, NY",
-    "position": "Research Intern",
-    "startDate": "2023-05-01",
-    "endDate": "2023-08-31"
-  },
-  {
-    "name": "UNESCWA",
-    "location": "Beirut, Lebanon",
-    "position": "Research Intern at Technology for Development Division",
-    "startDate": "2019-05",
-    "endDate": "2019-07"
-  },
-  {
-    "name": "Issam Fares Institute for Public Policy and International Affairs",
-    "location": "Beirut, Lebanon",
-    "position": "Research Intern at the Sustainability and Inclusive Development Cluster",
-    "startDate": "2019-01",
-    "endDate": "2019-03"
-  }
-],
-"volunteer": [
-  {
-    "organization": "Fatima Fellowship",
-    "position": "Co-Founder",
-    "location": "Global",
-    "startDate": "2021-02-01",
-    "endDate": "",
-    "highlights": []
-  }
-],
-"education": [
-  {
-    "institution": "University of Illinois Urbana-Champaign",
-    "location": "Champaign, IL",
-    "area": "Electrical and Computer Engineering",
-    "studyType": "Ph.D.",
-    "startDate": "2020",
-    "endDate": "",
-    "score": "3.83/4.0",
-    "courses": [
-      "ML for Software Engineering",
-      "Dependable AI Systems",
-      "Deep Learning",
-      "Pattern Recognition",
-      "Mathematical Models of Language"
+    "name": "Razan Baltaji",
+    "label": "Ph.D. Student, Electrical and Computer Engineering",
+    "email": "baltaji@illinois.edu",
+    "url": "",
+    "summary": "",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Champaign",
+      "countryCode": "US",
+      "region": "IL"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "razanbaltaji",
+        "url": "https://linkedin.com/in/razanbaltaji"
+      }
     ]
-  }
-],
-"awards": [
-  {
-    "title": "Best Physics Thesis Award",
-    "date": "2019",
-    "awarder": "American University of Beirut, Lebanon"
   },
-  {
-    "title": "Tripoli Municipality Excellence Scholarship",
-    "date": "2011",
-    "awarder": "Tripoli Municipality, Lebanon"
-  }
-],
-"publications": [
-  {
-    "name": "Many LLMs are More Utilitarian than One",
-    "publisher": "Advances in Neural Information Processing Systems (NeurIPS)",
-    "releaseDate": "2025",
-    "url": "",
-    "summary": ""
-  },
-  {
-    "name": "Cross-lingual Transfer in Programming Languages: An extensive Empirical Study",
-    "publisher": "Transactions on Machine Learning Research",
-    "releaseDate": "2025",
-    "url": "",
-    "summary": ""
-  },
-  {
-    "name": "Efficient Model-Agnostic Multi-group Equivariant Networks",
-    "publisher": "Transactions on Machine Learning Research",
-    "releaseDate": "2024",
-    "url": "",
-    "summary": ""
-  },
-  {
-    "name": "Conformity, Confabulation, and Impersonation: Cultural Persona Inconstancy in Multi-Agent LLM Collaboration",
-    "publisher": "Proceedings of the 2nd Workshop on Cross-Cultural Considerations in NLP (ACL)",
-    "releaseDate": "2024",
-    "url": "",
-    "summary": ""
-  },
-  {
-    "name": "Probing Numeracy and Logic of Language Models of Code",
-    "publisher": "2023 IEEE/ACM International Workshop on Interpretability and Robustness in Neural Software Engineering (InteNSE)",
-    "releaseDate": "2023",
-    "url": "",
-    "summary": ""
-  }
-],
-"interests": [],
-"references": [],
-"projects": []
+  "work": [
+    {
+      "name": "Coordinated Science Laboratory, University of Illinois Urbana-Champaign",
+      "location": "Champaign, IL",
+      "position": "Graduate Research Assistant",
+      "startDate": "2021-08-01",
+      "endDate": ""
+    },
+    {
+      "name": "IBM Research",
+      "location": "Yorktown Heights, NY",
+      "position": "Research Intern",
+      "startDate": "2022-05-01",
+      "endDate": "2022-08-31"
+    },
+    {
+      "name": "IBM Research",
+      "location": "Yorktown Heights, NY",
+      "position": "Research Intern",
+      "startDate": "2023-05-01",
+      "endDate": "2023-08-31"
+    },
+    {
+      "name": "UNESCWA",
+      "location": "Beirut, Lebanon",
+      "position": "Research Intern at Technology for Development Division",
+      "startDate": "2019-05",
+      "endDate": "2019-07"
+    },
+    {
+      "name": "Issam Fares Institute for Public Policy and International Affairs",
+      "location": "Beirut, Lebanon",
+      "position": "Research Intern at the Sustainability and Inclusive Development Cluster",
+      "startDate": "2019-01",
+      "endDate": "2019-03"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Fatima Fellowship",
+      "position": "Co-Founder",
+      "location": "Global",
+      "startDate": "2021-02-01",
+      "endDate": "",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Illinois Urbana-Champaign",
+      "location": "Champaign, IL",
+      "area": "Electrical and Computer Engineering",
+      "studyType": "Ph.D.",
+      "startDate": "2020",
+      "endDate": "",
+      "score": "3.83/4.0",
+      "courses": ["ML for Software Engineering", "Dependable AI Systems", "Deep Learning", "Pattern Recognition", "Mathematical Models of Language"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Best Physics Thesis Award",
+      "date": "2019",
+      "awarder": "American University of Beirut, Lebanon"
+    },
+    {
+      "title": "Tripoli Municipality Excellence Scholarship",
+      "date": "2011",
+      "awarder": "Tripoli Municipality, Lebanon"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Many LLMs are More Utilitarian than One",
+      "publisher": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "releaseDate": "2025",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "name": "Cross-lingual Transfer in Programming Languages: An extensive Empirical Study",
+      "publisher": "Transactions on Machine Learning Research",
+      "releaseDate": "2025",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "name": "Efficient Model-Agnostic Multi-group Equivariant Networks",
+      "publisher": "Transactions on Machine Learning Research",
+      "releaseDate": "2024",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "name": "Conformity, Confabulation, and Impersonation: Cultural Persona Inconstancy in Multi-Agent LLM Collaboration",
+      "publisher": "Proceedings of the 2nd Workshop on Cross-Cultural Considerations in NLP (ACL)",
+      "releaseDate": "2024",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "name": "Probing Numeracy and Logic of Language Models of Code",
+      "publisher": "2023 IEEE/ACM International Workshop on Interpretability and Robustness in Neural Software Engineering (InteNSE)",
+      "releaseDate": "2023",
+      "url": "",
+      "summary": ""
+    }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": []
 }
