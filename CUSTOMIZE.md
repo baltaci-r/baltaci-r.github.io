@@ -86,10 +86,10 @@ All changes made to this file are only visible after you rebuild the website. Th
 
 The homepage includes a machine-readable researcher profile in its HTML. This helps search tools interpret who you are and what you research; it does not add a visible section to your biography.
 
-- Edit [_data/profile.yml](_data/profile.yml) to update your research topics, role, and inquiry types. Keep these consistent with your visible biography.
-- Your name and description come from [_config.yml](_config.yml).
-- Your email and identity links (such as Google Scholar and LinkedIn) come from [_data/socials.yml](_data/socials.yml).
-- `serve_schema_org: true` enables this metadata. You do not need to edit the JSON in [_includes/metadata.liquid](_includes/metadata.liquid).
+- Edit [\_data/profile.yml](_data/profile.yml) to update your research topics, role, and inquiry types. Keep these consistent with your visible biography.
+- Your name and description come from [\_config.yml](_config.yml).
+- Your email and identity links (such as Google Scholar and LinkedIn) come from [\_data/socials.yml](_data/socials.yml).
+- `serve_schema_org: true` enables this metadata. You do not need to edit the JSON in [\_includes/metadata.liquid](_includes/metadata.liquid).
 
 Google Search Console requires a verification code from your own Google account:
 
