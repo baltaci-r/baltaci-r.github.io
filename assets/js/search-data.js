@@ -4,24 +4,28 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
   },{id: "nav-publications",
-          title: "publications",
+          title: "Publications",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "books-the-godfather",
-          title: 'The Godfather',
+        },{id: "news-successfully-defended-my-ph-d-dissertation-dissertation-slides",
+          title: 'Successfully defended my Ph.D. dissertation!  dissertation slides',
           description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{
+          section: "News",},{id: "news-collective-cognition-in-hybrid-groups-a-network-science-synthesis-is-accepted-for-springer-s-handbook-of-hybrid-intelligence",
+          title: 'Collective Cognition in Hybrid Groups: A Network Science Synthesis is accepted for Springer’s...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-when-transparency-backfires-corruption-in-cooperative-multi-agent-systems-is-now-on-arxiv-preprint",
+          title: 'New preprint, When Transparency Backfires: Corruption in Cooperative Multi‑Agent Systems, is now on...',
+          description: "",
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
