@@ -7,6 +7,7 @@ Here we will give you some tips on how to customize the website. One important t
 - [Customize](#customize)
   - [Project structure](#project-structure)
   - [Configuration](#configuration)
+  - [Researcher profile and search indexing](#researcher-profile-and-search-indexing)
   - [Modifying the CV information](#modifying-the-cv-information)
   - [Modifying the user and repository information](#modifying-the-user-and-repository-information)
   - [Creating new pages](#creating-new-pages)
@@ -80,6 +81,29 @@ The configuration file [\_config.yml](_config.yml) contains the main configurati
 > Note that the `url` and `baseurl` settings are used to generate the links of the website, as explained in the [install instructions](INSTALL.md).
 
 All changes made to this file are only visible after you rebuild the website. That means that you need to run `bundle exec jekyll serve` again if you are running the website locally or push your changes to GitHub if you are using GitHub Pages. All other changes are visible immediately, you only need to refresh the page.
+
+## Researcher profile and search indexing
+
+The homepage includes a machine-readable researcher profile in its HTML. This helps search tools interpret who you are and what you research; it does not add a visible section to your biography.
+
+- Edit [_data/profile.yml](_data/profile.yml) to update your research topics, role, and inquiry types. Keep these consistent with your visible biography.
+- Your name and description come from [_config.yml](_config.yml).
+- Your email and identity links (such as Google Scholar and LinkedIn) come from [_data/socials.yml](_data/socials.yml).
+- `serve_schema_org: true` enables this metadata. You do not need to edit the JSON in [_includes/metadata.liquid](_includes/metadata.liquid).
+
+Google Search Console requires a verification code from your own Google account:
+
+1. Open [Google Search Console](https://search.google.com/search-console/) and add a **URL prefix** property for `https://baltaci-r.github.io/`.
+2. Choose the **HTML tag** verification method. Copy only the value inside `content="..."` from the tag Google provides.
+3. Paste that value into `google_site_verification` in `_config.yml`, keeping `enable_google_verification: true`. For example, if Google shows `content="your-code"`, enter `google_site_verification: "your-code"`. Replace this example with the actual code from Google.
+4. Publish the changes to GitHub Pages. Verification checks the public site, not the localhost preview.
+5. Return to Search Console and click **Verify**. Leave the verification code in the configuration afterward.
+6. Open **Sitemaps** in Search Console and submit `sitemap.xml`.
+7. Use **URL inspection** to inspect the homepage and request indexing if needed.
+
+The site already generates `/sitemap.xml`, and [robots.txt](robots.txt) allows crawling and advertises that sitemap. No additional AI search crawler rule is needed with the current allow-all configuration. Submitting a sitemap or adding structured data does not guarantee inclusion in search results.
+
+See [Google's verification instructions](https://support.google.com/webmasters/answer/9008080) and [sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
 
 ## Modifying the CV information
 

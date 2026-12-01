@@ -1,8 +1,11 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: "Email: baltaji [at] illinois [dot] edu"
+research_interests:
+  - Multi-Agent Systems
+  - AI Safety
+subtitle: "baltaji [at] illinois [dot] edu"
 
 profile:
   align: right
@@ -17,7 +20,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: false # hide news items
+  enabled: true # show news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -33,6 +36,11 @@ Put your address / P.O. box / other info right below your picture. You can also 
 
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
 
-I am a PhD student at <a href='https://publish.illinois.edu/varshney/'>University of Illinois at Urbana Champaign</a>, advised by <a href='https://www.varshney.csl.illinois.edu/'>Lav Varshney</a>. Prior to that I completed my MSc and BSc in Physics at the <a href='https://www.aub.edu.lb/'>American University of Beirut</a>. My research explores multi-agent LLM systems and the emergent behavior of AI collectives, with the goal of building adaptive systems that extend human creativity and collective intelligence.
+Thanks for stopping by 👋
 
-Alongside academic work, I co-founded <a href='https://fatima.institute/'>Fatima Fellowship</a>, an international program dedicated to supporting aspiring researchers in AI from developing countries. Previously, I conducted research at <a href='https://archive.unescwa.org/our-work/technology-development'>Technology for Development Division</a> at United Nations Economic & Social Commission for Western Asia and the <a href='https://www.aub.edu.lb/ifi/Pages/Sustainability-Inclusive-Development.aspx'>Sustainability and Inclusive Development Cluster</a> at Issam Fares Institute for Public Policy and International Affairs, working on technology-driven approaches to development and public policy.
+I recently defended my PhD in ECE at <a href='https://publish.illinois.edu/varshney/'>UIUC</a>, advised by <a href='https://ai.stonybrook.edu/people/faculty/lav-r-varshney'>Lav R. Varshney</a>. 
+I study how collective behavior emerges from inter-agent <strong class="research-emphasis">dynamics</strong>, how information and norms persist or change as collectives <strong class="research-emphasis">evolve</strong> over time, and how to use these insights to design  <strong class="research-emphasis">governance</strong> mechanisms that ensure multi-agent safety. In my research, I draw on social science, particularly social psychology and cultural evolution.
+
+I also spent two summers with AI for Code team at IBM Research (2022/23), and earned my MSc and BSc in Physics at the <a href='https://www.aub.edu.lb/'>American University of Beirut</a>. Previously, I co-founded <a href='https://fatima.institute/'>Fatima Fellowship</a>, an international program supporting aspiring AI researchers from developing countries. Along the way, I have spent some time examining STI policy for development at <a href='https://www.unescwa.org/about/committees/technology'>UNESCWA</a> (2019) and <a href='https://www.aub.edu.lb/ifi/Pages/Sustainability-Inclusive-Development.aspx'>Issam Fares Institute</a> (2019). 
+
+Outside research, my favorite multi-agent system is a peloton. If you are a prospective PhD student in AI, feel free to reach out for help on research and PhD applications! 

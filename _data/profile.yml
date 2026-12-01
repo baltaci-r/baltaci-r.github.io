@@ -1,0 +1,15 @@
+# Researcher information included in the homepage's structured data.
+# Your name comes from _config.yml; email and profile links come from socials.yml.
+# Keep these details consistent with your visible biography.
+job_title: AI researcher
+
+research_topics:
+  - Multi-agent safety
+  - Multi-agent LLM systems
+  - Cooperation
+  - Collective intelligence
+
+contact_types:
+  - Research collaborations
+  - Media inquiries
+  - Research scientist opportunities

@@ -193,6 +193,33 @@ ul.task-list input[type="checkbox"] {
   color: var(--global-theme-color);
 }
 
+// About header
+
+.about-header .research-interests {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--global-theme-color);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.about-header .desc {
+  color: var(--global-text-color-light);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+// Research emphasis in the bio
+
+.research-emphasis {
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--global-theme-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
 // Profile
 
 .profile {
@@ -558,6 +585,45 @@ footer.sticky-bottom {
   }
 }
 
+// News
+
+.news {
+  .news-links {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.375rem;
+    margin-inline-start: 0.375rem;
+    vertical-align: baseline;
+  }
+
+  a.news-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 0.375rem;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 0.25rem;
+    background: transparent;
+    color: var(--global-theme-color);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    text-transform: none;
+    white-space: nowrap;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: 2px;
+    }
+  }
+}
+
 // Blog
 
 .header-bar {
@@ -872,6 +938,15 @@ footer.sticky-bottom {
         -ms-transition: 0.15s ease;
         -o-transition: 0.15s ease;
         transition: all 0.15s ease;
+      }
+
+      .bibtex {
+        pre,
+        pre code {
+          white-space: pre-wrap;
+          overflow-wrap: anywhere;
+          text-align: left;
+        }
       }
 
       div.abstract.hidden {

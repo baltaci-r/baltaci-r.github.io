@@ -1,10 +1,10 @@
 {% if site.enable_google_verification or site.enable_bing_verification %}
   <!-- Website verification -->
-  {% if site.enable_google_verification %}
-    <meta name="google-site-verification" content="{{ site.google_site_verification }}">
+  {% if site.enable_google_verification and site.google_site_verification != blank %}
+    <meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">
   {% endif %}
-  {% if site.enable_bing_verification %}
-    <meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+  {% if site.enable_bing_verification and site.bing_site_verification != blank %}
+    <meta name="msvalidate.01" content="{{ site.bing_site_verification | escape }}">
   {% endif %}
   <!--
     Avoid warning on Google Chrome Error with Permissions-Policy header:
@@ -226,22 +226,68 @@
     {% endcase %}
   {% endfor %}
 
+  {% assign sameaslinks = sameaslinks | compact | uniq %}
+  {% assign profile_name = author_name | strip %}
+  {% assign profile_url = '/' | absolute_url %}
+  {% assign person_id = profile_url | append: '#person' %}
+  {% assign metadata_url = page.url | absolute_url | remove_first: 'index.html' %}
+  {% assign metadata_description = page.description | default: site.description | strip %}
+
   <script type="application/ld+json">
     {
-        "author":
-        {
-            "@type": "Person",
-            "name": "{{ author_name }}"
-        },
-        "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
-        "@type": "{% if is_blog_post %}BlogPosting{% else %}WebSite{% endif %}",
-        "description": "{% if page.description %}{{ page.description }}{% else if site.description %}{{ site.description }}{% endif %}",
-        "headline": "{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}",
-        {% if sameaslinks != blank %}
-        "sameAs": {{ sameaslinks | jsonify }},
+      "@context": "https://schema.org",
+      {% if page.url == '/' %}
+      "@type": "ProfilePage",
+      "@id": {{ metadata_url | append: '#profile' | jsonify }},
+      "url": {{ metadata_url | jsonify }},
+      "name": {{ profile_name | jsonify }},
+      "description": {{ metadata_description | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "@id": {{ person_id | jsonify }},
+        "name": {{ profile_name | jsonify }},
+        "url": {{ profile_url | jsonify }},
+        "description": {{ metadata_description | jsonify }}
+        {% if site.data.profile.job_title != blank %},
+        "jobTitle": {{ site.data.profile.job_title | jsonify }}
         {% endif %}
-        "name": "{{ author_name }}",
-        "@context": "https://schema.org"
+        {% if site.data.profile.research_topics != blank %},
+        "knowsAbout": {{ site.data.profile.research_topics | jsonify }}
+        {% endif %}
+        {% if page.profile.image != blank %},
+        "image": {{ page.profile.image | prepend: 'assets/img/' | absolute_url | jsonify }}
+        {% endif %}
+        {% if sameaslinks != empty %},
+        "sameAs": {{ sameaslinks | jsonify }}
+        {% endif %}
+        {% if site.data.socials.email != blank %},
+        "email": {{ site.data.socials.email | jsonify }}
+          {% if site.data.profile.contact_types != blank %},
+        "contactPoint": [
+            {% for contact_type in site.data.profile.contact_types %}
+          {
+            "@type": "ContactPoint",
+            "contactType": {{ contact_type | jsonify }},
+            "email": {{ site.data.socials.email | jsonify }}
+          }{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+        ]
+          {% endif %}
+        {% endif %}
+      }
+      {% else %}
+      "@type": "{% if is_blog_post %}BlogPosting{% else %}WebPage{% endif %}",
+      "url": {{ metadata_url | jsonify }},
+      "name": {{ page.title | default: profile_name | jsonify }},
+      "headline": {{ page.title | default: profile_name | jsonify }},
+      "description": {{ metadata_description | jsonify }},
+      "author": {
+        "@type": "Person",
+        "@id": {{ person_id | jsonify }},
+        "name": {{ profile_name | jsonify }},
+        "url": {{ profile_url | jsonify }}
+      }
+      {% endif %}
     }
   </script>
 {% endif %}
