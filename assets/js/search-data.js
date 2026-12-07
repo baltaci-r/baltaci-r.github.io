@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-projects",
+          title: "Projects",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
         },{id: "news-successfully-defended-my-ph-d-dissertation-dissertation-slides",
           title: 'Successfully defended my Ph.D. dissertation!  dissertation slides',
           description: "",
@@ -25,7 +32,17 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-when-transparency-backfires-corruption-in-cooperative-multi-agent-systems-is-now-on-arxiv-preprint",
           title: 'New preprint, When Transparency Backfires: Corruption in Cooperative Multi‑Agent Systems, is now on...',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "projects-governance",
+          title: 'Governance',
+          description: "How do oversight and incentives shape cooperation in groups of AI agents and in human–AI teams?",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/governance/";
+            },},{id: "projects-group-dynamics",
+          title: 'Group Dynamics',
+          description: "How does deliberating with other agents change what an agent says or what a group decides?",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/group-dynamics/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
