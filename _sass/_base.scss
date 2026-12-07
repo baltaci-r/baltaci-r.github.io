@@ -330,6 +330,7 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-nav .nav-item .nav-link {
     color: var(--global-text-color);
+    font-weight: 500;
 
     &:hover {
       color: var(--global-hover-color);
@@ -338,8 +339,9 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-nav .nav-item.active > .nav-link {
     background-color: inherit;
-    font-weight: bolder;
     color: var(--global-theme-color);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
 
     &:hover {
       color: var(--global-hover-color);
@@ -426,7 +428,6 @@ ul.task-list input[type="checkbox"] {
 
 #light-toggle,
 #search-toggle {
-  padding: 0;
   border: 0;
   background-color: inherit;
   color: var(--global-text-color);
@@ -434,6 +435,10 @@ ul.task-list input[type="checkbox"] {
   &:hover {
     color: var(--global-hover-color);
   }
+}
+
+#search-toggle {
+  padding: 0;
 }
 
 // Social (bottom)
@@ -756,6 +761,18 @@ footer.sticky-bottom {
     img {
       width: 100%;
     }
+
+    > figure {
+      margin: 0;
+    }
+
+    .card-img-top {
+      display: block;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      padding: 1rem 1.25rem;
+      object-fit: contain;
+    }
   }
 
   .col {
@@ -816,6 +833,10 @@ footer.sticky-bottom {
       margin-bottom: 1rem;
 
       .preview {
+        display: block;
+        width: 100%;
+        height: auto;
+        padding: clamp(0.25rem, 5%, 0.75rem);
       }
 
       .abbr {
