@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "",
+          description: "¹ These authors contributed equally.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -26,7 +26,7 @@ ninja.data = [{
         },{id: "news-successfully-defended-my-ph-d-dissertation-dissertation-slides",
           title: 'Successfully defended my Ph.D. dissertation!  dissertation slides',
           description: "",
-          section: "News",},{id: "news-collective-cognition-in-hybrid-groups-a-network-science-synthesis-is-accepted-for-springer-s-handbook-of-hybrid-intelligence",
+          section: "News",},{id: "news-collective-cognition-in-hybrid-groups-a-network-science-synthesis-is-accepted-for-springer-s-handbook-of-hybrid-intelligence-unlocking-the-potential-of-human-machine-collaboration",
           title: 'Collective Cognition in Hybrid Groups: A Network Science Synthesis is accepted for Springer’s...',
           description: "",
           section: "News",},{id: "news-new-preprint-when-transparency-backfires-corruption-in-cooperative-multi-agent-systems-is-now-on-arxiv-preprint",
